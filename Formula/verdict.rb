@@ -1,24 +1,24 @@
 class Verdict < Formula
   desc "CLI for authoring, validating, formatting, and running Verdict"
   homepage "https://useverdict.dev"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/useverdict/verdict/releases/download/%40useverdict%2Fcli%400.2.0/verdict-0.2.0-darwin-arm64.tar.gz"
-      sha256 "0875124f5ff01a6ba93f0fed27b95a393f3a12c060a952a8df6aa652cce0fab6"
+      url "https://github.com/useverdict/verdict/releases/download/%40useverdict%2Fcli%400.3.0/verdict-0.3.0-darwin-arm64.tar.gz"
+      sha256 "1acba37b105824054fe825407f62292b94b8802d250b683093e0ec87a925a6e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/useverdict/verdict/releases/download/%40useverdict%2Fcli%400.2.0/verdict-0.2.0-linux-arm64.tar.gz"
-      sha256 "cf382e7d2208d69e46b4453035c14d67a923da94fafd8971384114da4ef34130"
+      url "https://github.com/useverdict/verdict/releases/download/%40useverdict%2Fcli%400.3.0/verdict-0.3.0-linux-arm64.tar.gz"
+      sha256 "928a40ff90330afba72b3b7b9ee79b1c27191987053c4f6d65c0b4b0ce32c709"
     end
     on_intel do
-      url "https://github.com/useverdict/verdict/releases/download/%40useverdict%2Fcli%400.2.0/verdict-0.2.0-linux-x64.tar.gz"
-      sha256 "a5eaab53b0637753da61b74bd4662d2c0e06f6b9f0b1cc10641e0d96c55aec80"
+      url "https://github.com/useverdict/verdict/releases/download/%40useverdict%2Fcli%400.3.0/verdict-0.3.0-linux-x64.tar.gz"
+      sha256 "f773825605b87bc63e5aa7f76bb45682303b0ddbfc909f8c34d7ade7af2e6dde"
     end
   end
 
